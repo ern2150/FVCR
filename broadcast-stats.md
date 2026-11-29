@@ -97,6 +97,18 @@ Intros
 [archive](broadcast-2025.md#intros)
 Latest Date | Video / Audio | Debut++
 -- | -- | --
+11/28/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙎𝙃𝙄𝙏
+11/28/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
+11/28/2026 | Northridge Directory / Yuni Wa - The Tones | 03/26/2023
+11/28/2026 | Fountains Tapan Das  / KNXWLEDGE - stilluhme | 12/15/2020
+11/28/2026 | Mustard vs Oreo Ninja / Yasuha - Flyday Chinatown | 8/9/2020
+11/28/2026 | Knight of Justice Death Call / (same as video) | 5/6/2021
+11/28/2026 | Jerry Harris - Bachelor Life / (same as video) | 5/6/2021
+11/28/2026 | Emergency Alert Please Stand by / (Beep) | 11/29/2020
+11/28/2026 | Cynthia Rothrock Umbrella Fight from Yes Madam / The Limit - She's So Divine | 11/29/2020
+11/28/2026 | SHIT FUCK / (same as video) | 5/4/2021
+11/28/2026 | Robowar loves Reb Brown / Michael Sembello - Automatic Man | 12/15/2020
+11/28/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 11/24/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙒𝙄𝘾𝙆𝙀𝙍
 11/24/2026 | THEN 2021 version / Doktor Plekter - Kavo | 11/4/2021
 11/24/2026 | WHAT'S WRONG WITH THOSE FUCKIN CARS MAN / Original audio, then FUN theme | 6/17/2021
@@ -105,7 +117,6 @@ Latest Date | Video / Audio | Debut++
 11/24/2026 | Wicker Thunderdome from Death Cage (1988) into CHAMP / Eddie Johns - More Spell on You | 3/25/2021
 11/24/2026 | Ski Masks and Flaming Chassis (Iron Angels) / Kali Uchis - After the Storm | 4/25/2021
 11/24/2026 | TV Asahi interludes / (same as video?) | 01/17/2023
-11/24/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 11/21/2026 | ---
 11/21/2026 | Saturday Morning Simulator Countdown Clock | 09/30/2023
 11/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘿𝙍𝙀𝘼𝙈𝙄𝙉𝙂
@@ -124,7 +135,6 @@ Latest Date | Video / Audio | Debut++
 11/14/2026 | VENOM RANGERS / Com Truise - Memory | 5/6/2021
 11/14/2026 | Vaporwave Beach / Ahero - Slow Summer | 7/26/2020
 11/12/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙆𝙊𝙈 𝙈𝙀𝙀
-11/12/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
 11/12/2026 | Royal Warriors strangers in the day / Network Music Ensemble - Holiday for Lovers | 4/22/2021
 11/12/2026 | Lethal Panther Grocery Guns / Alvvays - Dreams Tonite | 1/26/2021
 11/12/2026 | That Girl Is Violating Parole Inside / Boys Town Gang - Signed Sealed Delivered | 4/6/2021
@@ -165,16 +175,6 @@ Latest Date | Video / Audio | Debut++
 10/24/2026 | Motorbike v Car v Barrels (Danger Has Two Faces) / Dabeull - Special to Me | 8/8/2021
 10/24/2026 | Moped guy gets chain-dragged downstairs (Against All) / Moving Units - Between Us and Them | 3/9/2021
 10/24/2026 | TV fireworks FUN / El Guincho - Antillas | 04/09/2022
-10/22/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙎𝙃𝙄𝙏
-10/22/2026 | Northridge Directory / Yuni Wa - The Tones | 03/26/2023
-10/22/2026 | Fountains Tapan Das  / KNXWLEDGE - stilluhme | 12/15/2020
-10/22/2026 | Mustard vs Oreo Ninja / Yasuha - Flyday Chinatown | 8/9/2020
-10/22/2026 | Knight of Justice Death Call / (same as video) | 5/6/2021
-10/22/2026 | Jerry Harris - Bachelor Life / (same as video) | 5/6/2021
-10/22/2026 | Emergency Alert Please Stand by / (Beep) | 11/29/2020
-10/22/2026 | Cynthia Rothrock Umbrella Fight from Yes Madam / The Limit - She's So Divine | 11/29/2020
-10/22/2026 | SHIT FUCK / (same as video) | 5/4/2021
-10/22/2026 | Robowar loves Reb Brown / Michael Sembello - Automatic Man | 12/15/2020
 09/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘽𝘼𝙆𝙄 
 09/19/2026 | Ninja Knight Thunder Fox Studded headband crossbow lady vs G etc / Bob James - Shamboozie | 11/2/2021
 09/19/2026 | Baki end whiteout / (same as video) | 4/13/2021
