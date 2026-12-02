@@ -97,8 +97,15 @@ Intros
 [archive](broadcast-2025.md#intros)
 Latest Date | Video / Audio | Debut++
 -- | -- | --
+12/01/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙂𝙄𝙈𝙈𝙀
+12/01/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
+12/01/2026 | Hell Virgin vs Fingernail Lady (Saga of the Phoenix) / George Benson - Give Me the Night | 9/2/2021
+12/01/2026 | Suits vs T-Shirts Shootout (Dreaming the Reality) / Charles Bradley (feat Menahan Street Band) - Where Do We Go from Here | 9/26/2021
+12/01/2026 | Motorbike v Car v Barrels (Danger Has Two Faces) / Dabeull - Special to Me | 8/8/2021
+12/01/2026 | Moped guy gets chain-dragged downstairs (Against All) / Moving Units - Between Us and Them | 3/9/2021
+12/01/2026 | TV fireworks FUN / El Guincho - Antillas | 04/09/2022
+12/01/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 11/28/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙎𝙃𝙄𝙏
-11/28/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
 11/28/2026 | Northridge Directory / Yuni Wa - The Tones | 03/26/2023
 11/28/2026 | Fountains Tapan Das  / KNXWLEDGE - stilluhme | 12/15/2020
 11/28/2026 | Mustard vs Oreo Ninja / Yasuha - Flyday Chinatown | 8/9/2020
@@ -108,7 +115,6 @@ Latest Date | Video / Audio | Debut++
 11/28/2026 | Cynthia Rothrock Umbrella Fight from Yes Madam / The Limit - She's So Divine | 11/29/2020
 11/28/2026 | SHIT FUCK / (same as video) | 5/4/2021
 11/28/2026 | Robowar loves Reb Brown / Michael Sembello - Automatic Man | 12/15/2020
-11/28/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 11/24/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙒𝙄𝘾𝙆𝙀𝙍
 11/24/2026 | THEN 2021 version / Doktor Plekter - Kavo | 11/4/2021
 11/24/2026 | WHAT'S WRONG WITH THOSE FUCKIN CARS MAN / Original audio, then FUN theme | 6/17/2021
@@ -169,12 +175,6 @@ Latest Date | Video / Audio | Debut++
 10/27/2026 | Kill for Love trailer hates these cans / Le Matos - Rage of Honor | 3/30/2021
 10/27/2026 | Legend of the Fist of the North Star compilation / Tom Cat - Tough Boy | 3/16/2021
 10/27/2026 | IFD vs chickens / Xabungle end credits, original audio for shots and end music | 1/7/2021
-10/24/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙂𝙄𝙈𝙈𝙀
-10/24/2026 | Hell Virgin vs Fingernail Lady (Saga of the Phoenix) / George Benson - Give Me the Night | 9/2/2021
-10/24/2026 | Suits vs T-Shirts Shootout (Dreaming the Reality) / Charles Bradley (feat Menahan Street Band) - Where Do We Go from Here | 9/26/2021
-10/24/2026 | Motorbike v Car v Barrels (Danger Has Two Faces) / Dabeull - Special to Me | 8/8/2021
-10/24/2026 | Moped guy gets chain-dragged downstairs (Against All) / Moving Units - Between Us and Them | 3/9/2021
-10/24/2026 | TV fireworks FUN / El Guincho - Antillas | 04/09/2022
 09/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘽𝘼𝙆𝙄 
 09/19/2026 | Ninja Knight Thunder Fox Studded headband crossbow lady vs G etc / Bob James - Shamboozie | 11/2/2021
 09/19/2026 | Baki end whiteout / (same as video) | 4/13/2021
@@ -317,13 +317,6 @@ Latest Date | Cam / Video / Audio | Stuff
 12/06/2025 | VHS | DINOSAUR! "Go back in time with DINOSUAR!" (Christoper Reeve)
 12/06/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝘾𝘼𝙍 𝘾𝙍𝘼𝙕𝙔: 𝙏𝙃𝙀 𝙃𝙄𝙂𝙃𝙇𝙄𝙂𝙃𝙏𝙎 
 12/02/2025 | VHS | Wish for Wings that Work (Opus and Bill the Cat)
-11/26/2025 | PS3 | DVD [𝙃𝙊𝙉𝙂 𝙆𝙊𝙉𝙂 𝘼𝘾𝙏𝙄𝙊𝙉 𝙈𝙊𝙑𝙄𝙀 𝙏𝙍𝘼𝙄𝙇𝙀𝙍𝙎](https://github.com/ern2150/FVCR/issues/44) (disc 2, incl "Thunder Cops")
-11/22/2025 | PS3 | DVD 𝙃𝙊𝙉𝙂 𝙆𝙊𝙉𝙂 𝘼𝘾𝙏𝙄𝙊𝙉 𝙈𝙊𝙑𝙄𝙀 𝙏𝙍𝘼𝙄𝙇𝙀𝙍𝙎 (disc 1, incl "The Supergirl of Kung Fu")
-11/15/2025 | VHS | 𝙎𝙐𝙋𝙀𝙍 𝘾𝙇𝙐𝘽𝙎 (𝘾𝙃𝙐𝘽𝙎)
-11/15/2025 | VHS | "senior project short film from 2002" 𝙂𝙍𝙐𝙈𝘽𝙊𝙊𝙉
-11/15/2025 | VHS | "weird puppets" National Geographic Geo Kids: 𝘾𝙊𝙊𝙇 𝘾𝘼𝙏𝙎, 𝙍𝘼𝙄𝙉𝘿𝙍𝙊𝙋𝙎, 𝘼𝙉𝘿 𝙏𝙃𝙄𝙉𝙂𝙎 𝙏𝙃𝘼𝙏 𝙇𝙄𝙑𝙀 𝙄𝙉 𝙃𝙊𝙇𝙀𝙎
-11/08/2025 | VHS | MENTAL VERTIGO A VIRUS TO SUCCESS; DO YOU HAVE IT?
-11/08/2025 | VHS | "Something animated from Nickelodeon?" THE CAT CAME BACK, Blackberry Subway Jam, What on Earth!, The Egg
 
 
 
