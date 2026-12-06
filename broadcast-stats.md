@@ -17,8 +17,6 @@ Mixtape # | Mixtape Title | Last Seen | First Seen | Duration
 -- | -- | -- | -- | -- 
 MM4 | I'm Glad to See You're Prepared to Die | 06/16/2026 | 4/4/2021 | 50
 -- | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝘾𝙊𝙈𝙈𝙀𝙍𝘾𝙄𝘼𝙇 𝙑𝙃𝙎 𝘾𝙊𝙈𝙋𝙇𝘼𝙏𝙄𝙊𝙉 | 08/29/2026 | 8/10/2019 | 360
-MM7 | I'd Like to See You Try and Hurt Me | 09/08/2026 | 6/6/2021 | 58
-MM6 | It's Your Turn to Die | 09/12/2026 | 5/20/2021 | 73
 MM13 | Keep on Winning | 09/15/2026 | 8/22/2021 | 56
 61 | I Must Make Sure You Fail | 09/17/2026  | 3/14/2021 | 53
 81 | One Hell of a Nobody | 09/17/2026 | 03/27/2022 | 53
@@ -69,6 +67,8 @@ SMS1_2 | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝙎𝙄�
 68 | Endless Chain of Duels and Killings | 11/28/2026 | 6/27/2021 | 54
 78 | All for Revenge | 12/01/2026 | 1/9/2022 | 50
 82 | Are You Looking for Death? | 12/01/2026 | 05/15/2022 | 50
+MM6 | It's Your Turn to Die | 12/05/2026 | 5/20/2021 | 73
+MM7 | I'd Like to See You Try and Hurt Me | 12/05/2026 | 6/6/2021 | 58
 
 
 "Decades" by Weeks Since Seen, descending
@@ -77,12 +77,12 @@ SMS1_2 | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝙎𝙄�
 Decade | Available Tapes | Weeks since seen
 -- | -- | --
 _90s_ | 2 | 7 (Tue)
-MM10s | 10 | 2 (Thu)
-MM00s | 9 | 1 (Thu)
-Other | 6 | 0 (Sat)
-60s | 6 | 0 (Sat)
+MM10s | 10 | 3 (Thu)
+Other | 6 | 1 (Sat)
+60s | 6 | 1 (Sat)
 70s | 10 | 0 (Tue)
-80s | 10 | 4 (Tue)
+80s | 10 | 0 (Tue)
+MM00s | 9 | 0 (Sat)
 
 
 Mixtapes with Updates (by Last Changed) 
