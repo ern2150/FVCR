@@ -19,7 +19,6 @@ MM4 | I'm Glad to See You're Prepared to Die | 06/16/2026 | 4/4/2021 | 50
 -- | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝘾𝙊𝙈𝙈𝙀𝙍𝘾𝙄𝘼𝙇 𝙑𝙃𝙎 𝘾𝙊𝙈𝙋𝙇𝘼𝙏𝙄𝙊𝙉 | 08/29/2026 | 8/10/2019 | 360
 76 | If I See Him, I'll Kill Him | 10/01/2026 | 11/21/2021 | 49
 MM12 | Evil Is Never Invincible | 10/01/2026 | 8/10/2021 | 58
-89 | Don't You Know the State I'm In? | 10/01/2026 | 07/02/2023 | 47
 72 | Who Is the Champion Now? | 10/07/2026 | 9/7/2021 | 53
 90 | Every Different Way of Killing | 10/07/2026 | 07/23/2023 | 47
 83 | I Don't Mind a Little Danger | 10/10/2026 | 06/12/2022 | 50
@@ -69,6 +68,7 @@ MM13 | Keep on Winning | 12/12/2026 | 8/22/2021 | 56
 MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 70 | Take the Fight to the Enemy | 12/19/2026 | 7/11/2021 | 54
 88 | Under Attack in Hong Kong | 12/19/2026 | 06/18/2023 | 45
+89 | Don't You Know the State I'm In? | 12/22/2026 | 07/02/2023 | 47
 
 
 "Decades" by Weeks Since Seen, descending
@@ -76,13 +76,13 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 [archive](broadcast-2025.md#decades-by-last-seen-descending)
 Decade | Available Tapes | Weeks since seen
 -- | -- | --
-_90s_ | 2 | 9 (Tue)
+_90s_ | 2 | 10 (Tue)
 Other | 6 | 3 (Sat)
 MM00s | 9 | 2 (Sat)
 60s | 6 | 1 (Sat)
 MM10s | 10 | 0 (Wed)
 70s | 10 | 0 (Sat)
-80s | 10 | 0 (Sat)
+80s | 10 | 0 (Tue)
 
 
 Mixtapes with Updates (by Last Changed) 
