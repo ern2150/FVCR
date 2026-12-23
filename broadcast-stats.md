@@ -228,6 +228,9 @@ Bonus Clips
 [archive](broadcast-2025.md#bonus-clips)
 Latest Date | Cam / Video / Audio | Stuff
 -- | -- | --
+12/22/2026 | VHS | Santa's Secret Trooper (VR Troopers) (12/23/2025)
+12/22/2026 | VHS | Trailers: Gumby the movie, Magic School Bus, Kidsongs home video collection, Mary Kate & Ashley Detectives. Fay's 12 Dogs of Christmas (12/23/2025)
+12/22/2026 | VHS | Biker Mice From Mars - Chill Zone (12/20/2005)
 11/24/2026 | VCR | The Cat's Meow: the video - a furball of frisky feline fun
 11/19/2026 | VCR | Safety 4 Kids Entertainment Presents The ABCs of Safety Part II
 11/17/2026 | VCR | Safety 4 Kids Entertainment Presents The ABCs of Safety Part I (2003?)
@@ -307,9 +310,7 @@ Latest Date | Cam / Video / Audio | Stuff
 01/10/2026 | VHS | 2000 YOUNG LIFE CHURCH CAMP SCRAPBOOK
 12/31/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝙈𝙄𝙇𝙇𝙀𝙉𝙉𝙄𝙐𝙈 2000
 12/27/2025 | PS3 | DVD "X-NILO SHOW: Dinosuars and the Bible"
-12/23/2025 | VHS | Santa's Secret Trooper (VR Troopers)
 12/23/2025 | VHS | Fay's 12 Dogs of Christmas (incl trailers for other kid videos)
-12/20/2025 | VHS | Biker Mice From Mars - Chill Zone
 12/20/2025 | VHS | Warren Miller - Snowriders 2
 12/16/2025 | VHS | Secret Adventures: SNAG
 12/13/2025 | PS3 | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝘿𝙑𝘿 - 𝙋𝙊𝙒𝙀𝙇𝙇 𝙋𝙍𝙀𝙎𝙀𝙉𝙏𝙎 𝘽𝘼𝙎𝙄𝘾 𝙏𝙍𝘼𝙄𝙉𝙄𝙉𝙂 +
