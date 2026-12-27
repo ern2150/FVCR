@@ -69,6 +69,8 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 70 | Take the Fight to the Enemy | 12/19/2026 | 7/11/2021 | 54
 88 | Under Attack in Hong Kong | 12/19/2026 | 06/18/2023 | 45
 89 | Don't You Know the State I'm In? | 12/22/2026 | 07/02/2023 | 47
+72 | Who Is the Champion Now? | 12/26/2026 | 9/7/2021 | 53
+76 | If I See Him, I'll Kill Him | 12/26/2026 | 11/21/2021 | 49
 
 
 "Decades" by Weeks Since Seen, descending
@@ -77,13 +79,12 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 Decade | Available Tapes | Weeks since seen
 -- | -- | --
 _90s_ | 2 | 10 (Tue)
-Other | 6 | 3 (Sat)
-MM00s | 9 | 2 (Sat)
-60s | 6 | 1 (Sat)
-MM10s | 10 | 0 (Wed)
-70s | 10 | 0 (Sat)
+Other | 6 | 4 (Sat)
+MM00s | 9 | 3 (Sat)
+60s | 6 | 2 (Sat)
+MM10s | 10 | 1 (Wed)
 80s | 10 | 0 (Tue)
-
+70s | 10 | 0 (Sat)
 
 Mixtapes with Updates (by Last Changed) 
 -----
