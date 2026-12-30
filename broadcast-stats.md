@@ -20,8 +20,6 @@ MM4 | I'm Glad to See You're Prepared to Die | 06/16/2026 | 4/4/2021 | 50
 76 | If I See Him, I'll Kill Him | 10/01/2026 | 11/21/2021 | 49
 MM12 | Evil Is Never Invincible | 10/01/2026 | 8/10/2021 | 58
 72 | Who Is the Champion Now? | 10/07/2026 | 9/7/2021 | 53
-90 | Every Different Way of Killing | 10/07/2026 | 07/23/2023 | 47
-83 | I Don't Mind a Little Danger | 10/10/2026 | 06/12/2022 | 50
 79 | A Frightening Experience | 10/10/2026 | 1/16/2022 | 57
 91 | Reprieve from Chaos | 10/13/2026 | 02/03/2024 | 49
 MM10 | The Splatter and Gore Department | 10/13/2026 | 7/15/2021 | 59
@@ -71,6 +69,8 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 89 | Don't You Know the State I'm In? | 12/22/2026 | 07/02/2023 | 47
 72 | Who Is the Champion Now? | 12/26/2026 | 9/7/2021 | 53
 76 | If I See Him, I'll Kill Him | 12/26/2026 | 11/21/2021 | 49
+90 | Every Different Way of Killing | 12/29/2026 | 07/23/2023 | 47
+83 | I Don't Mind a Little Danger | 12/29/2026 | 06/12/2022 | 50
 
 
 "Decades" by Weeks Since Seen, descending
@@ -78,13 +78,13 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 [archive](broadcast-2025.md#decades-by-last-seen-descending)
 Decade | Available Tapes | Weeks since seen
 -- | -- | --
-_90s_ | 2 | 10 (Tue)
 Other | 6 | 4 (Sat)
 MM00s | 9 | 3 (Sat)
 60s | 6 | 2 (Sat)
-MM10s | 10 | 1 (Wed)
-80s | 10 | 0 (Tue)
+MM10s | 10 | 2 (Wed)
 70s | 10 | 0 (Sat)
+_90s_ | 2 | 0 (Tue)
+80s | 10 | 0 (Tue)
 
 Mixtapes with Updates (by Last Changed) 
 -----
@@ -98,6 +98,12 @@ Intros
 [archive](broadcast-2025.md#intros)
 Latest Date | Video / Audio | Debut++
 -- | -- | --
+12/29/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙈𝘼𝙂𝙄𝘾
+12/29/2026 | (Vampire Raiders Ninja Queen) end scene / Yung Bae - Magic | 09/29/2022
+12/29/2026 | Rothrock v Kathy Foot-off (Righting Wrongs) / King Pari - Understanding | 5/15/2022
+12/29/2026 | Fashion Show Massacre at the Mini-Louvre (She Shoots Straight) / Black and White Co - Black and White | 5/27/2021
+12/29/2026 | Mugen Marvels (Future Cops) / Marvel vs Capcom 2 - River Stage | 4/1/20211
+12/29/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 12/26/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙑𝙀𝙉𝙊𝙈
 12/26/2026 | THEN 2021 version / Doktor Plekter - Kavo | 11/4/2021
 12/26/2026 | Green tinted action movie (Dark Day Express aka Mission Hunter) / Delegation - Heartache No. 9 | 2/4/2021
@@ -105,7 +111,6 @@ Latest Date | Video / Audio | Debut++
 12/26/2026 | Anime Tokyo Explosion Plastic Little / Caribou - Odessa | 11/8/2020
 12/26/2026 | VENOM RANGERS / Com Truise - Memory | 5/6/2021
 12/26/2026 | Vaporwave Beach / Ahero - Slow Summer | 7/26/2020
-12/26/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
 12/22/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙆𝙊𝙈 𝙈𝙀𝙀
 12/22/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
 12/22/2026 | Royal Warriors strangers in the day / Network Music Ensemble - Holiday for Lovers | 4/22/2021
@@ -171,11 +176,6 @@ Latest Date | Video / Audio | Debut++
 11/19/2026 | Suits vs Sweaters in an indestructible compact car (Mafia Blues) / Nancy Wilson - I'm in Love | 11/14/2021
 11/19/2026 | TV Destruction - "Have you seen her?" skate bowl / Phil Perry - Dreaming's Out of Season | 11/14/2021
 11/19/2026 | Sitar Suit Seaside Scramble from [Hard Bastard](https://youtu.be/5ORsGbP4kzs?t=4601) / (the affair, then) [J Dilla - Coming Back](https://www.youtube.com/watch?v=NuNQrW7Msrk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=12) | 7/20/2021
-11/17/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙈𝘼𝙂𝙄𝘾
-11/17/2026 | (Vampire Raiders Ninja Queen) end scene / Yung Bae - Magic | 09/29/2022
-11/17/2026 | Rothrock v Kathy Foot-off (Righting Wrongs) / King Pari - Understanding | 5/15/2022
-11/17/2026 | Fashion Show Massacre at the Mini-Louvre (She Shoots Straight) / Black and White Co - Black and White | 5/27/2021
-11/17/2026 | Mugen Marvels (Future Cops) / Marvel vs Capcom 2 - River Stage | 4/1/20211
 09/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘽𝘼𝙆𝙄 
 09/19/2026 | Ninja Knight Thunder Fox Studded headband crossbow lady vs G etc / Bob James - Shamboozie | 11/2/2021
 09/19/2026 | Baki end whiteout / (same as video) | 4/13/2021
@@ -327,7 +327,7 @@ Outros
 
 Latest Date | Video / Audio
 -- | --
-12/26/2026 | Track and Field Tigamask / Native Son - Farewell My Love (FVCR remix)
+12/29/2026 | Track and Field Tigamask / Native Son - Farewell My Love (FVCR remix)
 
 
 Notes
