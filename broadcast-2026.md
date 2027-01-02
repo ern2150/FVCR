@@ -1,0 +1,335 @@
+Table of Contents
+-----
+ - [Mixtapes by Last Seen](#sorted-by-last-date-most-recent-date-ascending)
+ - [Mixtape Decades Stats](#decades-by-weeks-since-seen-descending)
+ - [Mixtapes with Updates](#mixtapes-with-updates-by-last-changed)
+ - [Intros](#intros)
+ - [Bonus Clips](#bonus-clips)
+ - [Outros](#outros)
+ - [Footnotes](#notes)
+
+
+
+Sorted by Last date (Most recent date), ascending 
+-----
+[archive](broadcast-2025.md)
+Mixtape # | Mixtape Title | Last Seen | First Seen | Duration 
+-- | -- | -- | -- | -- 
+MM4 | I'm Glad to See You're Prepared to Die | 06/16/2026 | 4/4/2021 | 50
+-- | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝘾𝙊𝙈𝙈𝙀𝙍𝘾𝙄𝘼𝙇 𝙑𝙃𝙎 𝘾𝙊𝙈𝙋𝙇𝘼𝙏𝙄𝙊𝙉 | 08/29/2026 | 8/10/2019 | 360
+76 | If I See Him, I'll Kill Him | 10/01/2026 | 11/21/2021 | 49
+MM12 | Evil Is Never Invincible | 10/01/2026 | 8/10/2021 | 58
+72 | Who Is the Champion Now? | 10/07/2026 | 9/7/2021 | 53
+79 | A Frightening Experience | 10/10/2026 | 1/16/2022 | 57
+91 | Reprieve from Chaos | 10/13/2026 | 02/03/2024 | 49
+MM10 | The Splatter and Gore Department | 10/13/2026 | 7/15/2021 | 59
+MM18 | Fought Against All Evils | 10/17/2026  | 1/23/2022 | 51
+MM15 | Don't Be Afraid of Me | 10/17/2026 | 12/05/2021 | 55
+MM14 | Fights the Evils with Great Power | 10/17/2026 | 9/26/2021 | 64
+MM17 | Ninja Challenge Card | 10/20/2026 | 1/2/2022 | 52
+MM16 | Today We Shall Kill Each Other | 10/20/2026 | 12/21/2021 | 52
+67 | Together We Will Smash Them | 10/22/2026 | 6/20/2021 | 53
+MM9 | Hit Me Like You Mean It | 10/22/2026  | 7/8/2021 | 59
+87 | Win without Failing | 10/24/2026 | 02/12/2023 | 46
+80 | Pass Through All Hard Times | 10/24/2026 | 02/20/2022 | 46
+85 | The Power You Are Seeking | 10/27/2026 | 11/13/2022 | 45
+49 | Despise the Dark 2020 Halloween vol 2 | 10/27/2026 | 10/11/2020 | 60
+84 | Poor Doomed Humans | 10/30/2026 | 10/16/2022 | 51
+  | Evil Is Excusable 2021 Halloween Vol 1 | 10/30/2026 | 10/3/2021 | 45
+74 | The End of Your Earthly Time 2021 Halloween Vol 2 | 10/30/2026 | 10/10/2021 | 52
+  | Devil Mountain 2021 Halloween Vol 3 | 10/30/2026 | 10/17/2021 | 49
+77 | Ninja City | 11/03/2026 | 11/28/2021 | 49
+71 | I Don't Belong Here | 11/05/2026 | 8/1/2021 | 54
+73 | The Whirlpool of Battle | 11/06/2026 | 9/21/2021 | 62
+MM3 | Blood, Lust, and Intrigue | 11/06/2026 | 3/9/2021 | 54
+MM2 | Why Are You Playing Heroes? | 11/10/2026 | 2/23/2021 | 64
+64 | Hold You Close and Feel Things | 11/10/2026 | 4/18/2021 | 58
+MM1 | Get Rich Regardless of the Means (End of 2019) | 11/12/2026 | 11/14/2019 | 66
+MM19 | Ghost Shadow Squad | 11/12/2026 | 02/06/2022 | 55
+27 | [Open the Strange Realm](https://github.com/ern2150/FVCR/wiki/Mixtape-27:-Open-the-Strange-Realm) | 11/14/2026 ~~4/25/2021~~ | 3/8/2020 | 72
+66 | Do You Really Have the Confidence? | 11/14/2026 | 5/23/2021 | 56
+MM5 | Danger Straight Ahead | 11/17/2026 | 4/4/2021 | 57
+MM8 | The Sword of Catastrophe | 11/19/2026 | 6/15/2021 | 58
+SMS1_2 | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝙎𝙄𝙈𝙐𝙇𝘼𝙏𝙊𝙍 1 + 2 | 11/21/2026 | 09/30/2023 | 117
+69 | SUMMERTIME | 11/24/2026 | 7/4/2021 | 65
+19 | Easy Movie Intro Vortex | 11/28/2026 ~~8/20/2020~~ | 1/14/2020 | 85
+68 | Endless Chain of Duels and Killings | 11/28/2026 | 6/27/2021 | 54
+78 | All for Revenge | 12/01/2026 | 1/9/2022 | 50
+82 | Are You Looking for Death? | 12/01/2026 | 05/15/2022 | 50
+MM6 | It's Your Turn to Die | 12/05/2026 | 5/20/2021 | 73
+MM7 | I'd Like to See You Try and Hurt Me | 12/05/2026 | 6/6/2021 | 58
+75 | Never Show Emotion | 12/08/2026 | 11/07/2021 | 48
+81 | One Hell of a Nobody | 12/08/2026 | 03/27/2022 | 53
+61 | I Must Make Sure You Fail | 12/12/2026  | 3/14/2021 | 53
+MM13 | Keep on Winning | 12/12/2026 | 8/22/2021 | 56
+86 | The Passion and Death of their Struggle | 12/16/2026 | 12/22/2022 | 43
+MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
+70 | Take the Fight to the Enemy | 12/19/2026 | 7/11/2021 | 54
+88 | Under Attack in Hong Kong | 12/19/2026 | 06/18/2023 | 45
+89 | Don't You Know the State I'm In? | 12/22/2026 | 07/02/2023 | 47
+72 | Who Is the Champion Now? | 12/26/2026 | 9/7/2021 | 53
+76 | If I See Him, I'll Kill Him | 12/26/2026 | 11/21/2021 | 49
+90 | Every Different Way of Killing | 12/29/2026 | 07/23/2023 | 47
+83 | I Don't Mind a Little Danger | 12/29/2026 | 06/12/2022 | 50
+
+
+"Decades" by Weeks Since Seen, descending
+-----
+[archive](broadcast-2025.md#decades-by-last-seen-descending)
+Decade | Available Tapes | Weeks since seen
+-- | -- | --
+Other | 6 | 4 (Sat)
+MM00s | 9 | 3 (Sat)
+60s | 6 | 2 (Sat)
+MM10s | 10 | 2 (Wed)
+70s | 10 | 0 (Sat)
+_90s_ | 2 | 0 (Tue)
+80s | 10 | 0 (Tue)
+
+Mixtapes with Updates (by Last Changed) 
+-----
+[archive](broadcast-2025.md#mixtapes-with-updates-by-last-changed)
+Mixtape # | Title | Update | Last Changed
+-- | -- | -- | --
+
+
+Intros
+------
+[archive](broadcast-2025.md#intros)
+Latest Date | Video / Audio | Debut++
+-- | -- | --
+12/29/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙈𝘼𝙂𝙄𝘾
+12/29/2026 | (Vampire Raiders Ninja Queen) end scene / Yung Bae - Magic | 09/29/2022
+12/29/2026 | Rothrock v Kathy Foot-off (Righting Wrongs) / King Pari - Understanding | 5/15/2022
+12/29/2026 | Fashion Show Massacre at the Mini-Louvre (She Shoots Straight) / Black and White Co - Black and White | 5/27/2021
+12/29/2026 | Mugen Marvels (Future Cops) / Marvel vs Capcom 2 - River Stage | 4/1/20211
+12/29/2026 | 𝙒𝘼𝙏𝘾𝙃 𝙏𝙑 𝘼𝙉𝘿 𝙎𝙏𝘼𝙔 𝙄𝙉𝘿𝙊𝙊𝙍𝙎
+12/26/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙑𝙀𝙉𝙊𝙈
+12/26/2026 | THEN 2021 version / Doktor Plekter - Kavo | 11/4/2021
+12/26/2026 | Green tinted action movie (Dark Day Express aka Mission Hunter) / Delegation - Heartache No. 9 | 2/4/2021
+12/26/2026 | Thunder of Gigantic Serpent Opener / Azul y Negra - Isadora | 12/6/2020
+12/26/2026 | Anime Tokyo Explosion Plastic Little / Caribou - Odessa | 11/8/2020
+12/26/2026 | VENOM RANGERS / Com Truise - Memory | 5/6/2021
+12/26/2026 | Vaporwave Beach / Ahero - Slow Summer | 7/26/2020
+12/22/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙆𝙊𝙈 𝙈𝙀𝙀
+12/22/2026 | Stream Trailer 2023 / The Go Team - Titanic Vandalism (thanks SuburbanSocrates) | 01/05/2023
+12/22/2026 | Royal Warriors strangers in the day / Network Music Ensemble - Holiday for Lovers | 4/22/2021
+12/22/2026 | Lethal Panther Grocery Guns / Alvvays - Dreams Tonite | 1/26/2021
+12/22/2026 | That Girl Is Violating Parole Inside / Boys Town Gang - Signed Sealed Delivered | 4/6/2021
+12/22/2026 | Barrel and Snorkel Strats (Hard Justice) / Heatwave - Lay It on Me | 11/29/2020
+12/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙆𝙄𝙏𝙏𝙔
+12/19/2026 | Kaiju Konga feat Hanuman Evisceration / Meiko Nakahara - Fantasy | 4/8/2021
+12/19/2026 | KittyKats  / This Mortal Coil - Sixteen Days | 12/29/2022
+12/19/2026 | Mike Abbot Jacket sword v gun / The Soft Boys - I Wanna Destroy You | 8/2/2020
+12/19/2026 | Roberta Cop - I Love Maria / MSTRKRFT - WORK ON YOU | 3/11/2021
+12/16/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙎𝙇𝙊𝙒
+12/16/2026 | Motocross indoors FUN (Stabilizer) / Network Music Ensemble - Rollercoaster | 8/22/2021
+12/16/2026 | Angel Terminators / The First Family - Slow Motion | 2/11/2021
+12/16/2026 | GoRenger v Gold Moon GOOOOOOOOOAL / Casiopea - Looking Up | 5/20/2021
+12/16/2026 | FUNinja Explosions / Jun Miyake - 34 West 10th Street | 5/20/2021
+12/12/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙍𝘼𝙈𝙀𝙎𝙃
+12/12/2026 | Ninja Condors fight scene that never ends / Vanilla - The People | 12/15/2020
+12/12/2026 | FMW Opener / FMW Closer | 12/6/2020
+12/12/2026 | Space Needle FUN / Jet Life - 1st Place (instrumental) | 4/20/2021
+12/12/2026 | Mike says that's good shit, but the guy who killed Paul is "Looking for war" / (same as video) | 11/11/2021
+12/12/2026 | Wheres Da Schtuff / Original Audio | 11/28/2021
+12/12/2026 | Gordon listens to something on his walkman -- it's Ninja the Protector credits! / DANDY COLOGNE, Original Audio | 11/21/2021
+12/12/2026 | Hop on Losercycle / LINDBERG - RUSH LIFE | 5/10/2020
+12/12/2026 | UDUNOME / Michiaki Watanabe - Jun no Uta (karaoke) | 8/13/2020
+12/12/2026 | Seattle Freemont Troll Bridge, Archie McPhee, FUN / Mac DeMarco - Young Coconut | 12/15/2020
+12/12/2026 | Ramesh and Ganesh Warn and Welcome You All / Pierre Porte - The Lazy Game | 1/26/2021
+12/08/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙈𝘼𝙍𝙔
+12/08/2026 | shoulder-mounted rocket vs building vs cycles (Eat My Dust) / Ramsey Lewis - Something About You (FVCR IFD speed) | 12/21/2021
+12/08/2026 | Fox Force Four Fiesta Firearm Fun "boss in Sicily" [Angel's Mission](https://youtu.be/gRlM8ExBJjo?t=4079) / Original Audio, George Duke - Reach Out | 5/2/2021
+12/08/2026 | Can't Beat Dick Wei (Angel Enforcers) / Wanda Walden - I Must Be Dreamin' | 4/29/2021
+12/08/2026 | Mary Can You Hear Me / King Pari feat Velvet Negroni - Mary | 5/13/2021
+12/05/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘾𝙃𝙄𝘾𝙆𝙀𝙉
+12/05/2026 | Kill for Love trailer hates these cans / Le Matos - Rage of Honor | 3/30/2021
+12/05/2026 | Legend of the Fist of the North Star compilation / Tom Cat - Tough Boy | 3/16/2021
+12/05/2026 | IFD vs chickens / Xabungle end credits, original audio for shots and end music | 1/7/2021
+12/01/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙂𝙄𝙈𝙈𝙀
+12/01/2026 | Hell Virgin vs Fingernail Lady (Saga of the Phoenix) / George Benson - Give Me the Night | 9/2/2021
+12/01/2026 | Suits vs T-Shirts Shootout (Dreaming the Reality) / Charles Bradley (feat Menahan Street Band) - Where Do We Go from Here | 9/26/2021
+12/01/2026 | Motorbike v Car v Barrels (Danger Has Two Faces) / Dabeull - Special to Me | 8/8/2021
+12/01/2026 | Moped guy gets chain-dragged downstairs (Against All) / Moving Units - Between Us and Them | 3/9/2021
+12/01/2026 | TV fireworks FUN / El Guincho - Antillas | 04/09/2022
+11/28/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙎𝙃𝙄𝙏
+11/28/2026 | Northridge Directory / Yuni Wa - The Tones | 03/26/2023
+11/28/2026 | Fountains Tapan Das  / KNXWLEDGE - stilluhme | 12/15/2020
+11/28/2026 | Mustard vs Oreo Ninja / Yasuha - Flyday Chinatown | 8/9/2020
+11/28/2026 | Knight of Justice Death Call / (same as video) | 5/6/2021
+11/28/2026 | Jerry Harris - Bachelor Life / (same as video) | 5/6/2021
+11/28/2026 | Emergency Alert Please Stand by / (Beep) | 11/29/2020
+11/28/2026 | Cynthia Rothrock Umbrella Fight from Yes Madam / The Limit - She's So Divine | 11/29/2020
+11/28/2026 | SHIT FUCK / (same as video) | 5/4/2021
+11/28/2026 | Robowar loves Reb Brown / Michael Sembello - Automatic Man | 12/15/2020
+11/24/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙒𝙄𝘾𝙆𝙀𝙍
+11/24/2026 | WHAT'S WRONG WITH THOSE FUCKIN CARS MAN / Original audio, then FUN theme | 6/17/2021
+11/24/2026 | Hong Kong? No matter where you hide out... (Super Ninja) / (same as video) | 4/1/2021
+11/24/2026 | Future Cops Jazzy Jeff / Capcom Sound Team - Jazzy NYC '99 | 4/1/2021
+11/24/2026 | Wicker Thunderdome from Death Cage (1988) into CHAMP / Eddie Johns - More Spell on You | 3/25/2021
+11/24/2026 | Ski Masks and Flaming Chassis (Iron Angels) / Kali Uchis - After the Storm | 4/25/2021
+11/24/2026 | TV Asahi interludes / (same as video?) | 01/17/2023
+11/21/2026 | ---
+11/21/2026 | Saturday Morning Simulator Countdown Clock | 09/30/2023
+11/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘿𝙍𝙀𝘼𝙈𝙄𝙉𝙂
+11/19/2026 | Suits vs Sweaters in an indestructible compact car (Mafia Blues) / Nancy Wilson - I'm in Love | 11/14/2021
+11/19/2026 | TV Destruction - "Have you seen her?" skate bowl / Phil Perry - Dreaming's Out of Season | 11/14/2021
+11/19/2026 | Sitar Suit Seaside Scramble from [Hard Bastard](https://youtu.be/5ORsGbP4kzs?t=4601) / (the affair, then) [J Dilla - Coming Back](https://www.youtube.com/watch?v=NuNQrW7Msrk&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=12) | 7/20/2021
+09/19/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝘽𝘼𝙆𝙄 
+09/19/2026 | Ninja Knight Thunder Fox Studded headband crossbow lady vs G etc / Bob James - Shamboozie | 11/2/2021
+09/19/2026 | Baki end whiteout / (same as video) | 4/13/2021
+09/19/2026 | HEYYYY JAPAAAAN / (same as video) | 4/13/2021
+09/19/2026 | Baki fights Big Red Cord Cutter / Roger Daltrey - Escape Part Two, original audio | 4/13/2021
+09/19/2026 | W*ING Danger Zone Freddy v Leatherface Wrestling / Seymour Milton - Manila Skies | 10/6/2020
+09/19/2026 | ULTRAMAN ZOFFY lsd opener / Hudson People - Trip to Your Mind | 2/18/2021
+09/19/2026 | (blip)
+09/19/2026 | Ninja the Protector (gordon listens to cassette, then henshins), Schtuff | 4/20/2021
+09/19/2026 | (rollover)
+08/22/2026 | Michael Sembello - Automatic Man | 09/15/2020 
+08/22/2026 | Arcade attack Silverball Heroes (excerpt with all the animation) | 09/27/2022
+08/22/2026 | Azul y Negro - Isadora | 7/14/2020
+08/15/2026 | Jerry Harris Collected Videos (Exercise Your Body, Bachelor Life, etc)
+08/13/2026 | THEN 2020 version / Doktor Plekter - Kavo | 7/23/2020
+08/13/2026 | (catch up with these later)
+08/07/2026 | 𝙁𝙊𝙍𝘾𝙀𝘿 𝙎𝙏𝙀𝙍𝙀𝙊 // 𝙁𝙑𝘾𝙍 𝙑𝙃𝙎 𝙈𝙐𝙎𝙄𝘾 𝙑𝙄𝘿𝙀𝙊 𝘾𝙊𝙇𝙇𝙀𝘾𝙏𝙄𝙊𝙉
+08/07/2026 | [Character Profiles: Hanuman](https://github.com/ern2150/FVCR/wiki/Common-Sources:-Hanuman-vs-7-Ultramen-(1974)#hanuman-vs-sun) / [The Go Team - Kickstart](https://youtu.be/wQg7qOB5Heg) | 8/27/2020
+08/07/2026 | Mike Abbot Jacket sword v gun / The Soft Boys - I Wanna Destroy You | 8/2/2020
+08/07/2026 | Hot Yachts Cold Water🎧 / Air Suspension Club - Seaside in the Twilight | 11/29/2020
+08/07/2026 | [Cyber Ninja Opening Battle](https://archive.org/details/CYBERNINJA_201812/CYBER+NINJA.ISO?start=109) / [Tony McAlpine - Tears of the Sahara](https://www.youtube.com/watch?v=aMvqc25AQik&list=PLJtR8g5T43rvjjvxux6FmctAc6AYLDD7W&index=83) | 7/14/2020
+08/07/2026 | Barrel and Snorkel Strats (Hard Justice) / Heatwave - Lay It on Me | 11/29/2020
+08/07/2026 | Vaporwave Beach (School Wars etc) / Ahero - Slow Summer | 7/26/2020
+08/07/2026 | Hop on Losercycle (Changeman) / LINDBERG - RUSH LIFE | 5/10/2020
+08/07/2026 | UDUNOME (Deadline Auto Theft) / Michiaki Watanabe - Jun no Uta (karaoke) | 8/13/2020
+08/07/2026 | Good lookin swords, Gordon Cycle Battle, "I am the champion of the ninjas" (Ninja the Protector) / Original audio, BIll Conti - Runaway, Dandy Cologne | 6/11/2020
+08/07/2026 | SoundMarket - Earthshine / (same as video) | 4/1/2021
+08/07/2026 | Zodiac and Jason the Terrible / (same as video) | 4/1/2021
+08/07/2026 | Drifting Women / Rainbo - Integra Type | 11/8/2020
+08/07/2026 | Colorbars Beach Bodies / Wavelord - Snow in Miami | 4/1/2021
+08/07/2026 | Fountains Tapan Das  / KNXWLEDGE - stilluhme | 12/15/2020
+08/07/2026 | Mustard vs Oreo Ninja (Godfather the Master) / Yasuha - Flyday Chinatown | 8/9/2020
+08/07/2026 | Seattle Freemont Troll Bridge, Archie McPhee, FUN / Mac DeMarco - Young Coconut | 12/15/2020
+08/07/2026 | Ramesh and Ganesh Warn and Welcome You All / Pierre Porte - The Lazy Game | 1/26/2021
+08/07/2026 | Mary Character Profile / Brothers Johnson - Good to You | 8/13/2020
+08/07/2026 | PINK TIMECLOCK TOP RIGHT 10:00 | ???
+08/07/2026 | Tough Maskman / Lindberg - Rush Life | ~5/10/2020
+08/07/2026 | Space - Just Blue (live) / (same as video) | 8/2/2020
+02/19/2026 | --
+12/20/2025 | **_FORGOTTEN VCR CHRISTMAS SPECIAL PART ONE_**
+12/20/2025 | Reader's Digest Old Fashioned Christmas / Parkland - Factory Settings | 12/20/2025
+12/20/2025 | --
+
+++ outside of a mixtape or bonus clip, as a stream opener
+
+
+Bonus Clips
+-----------
+(also includes things shown on-camera like VHS Covers)
+
+[archive](broadcast-2025.md#bonus-clips)
+Latest Date | Cam / Video / Audio | Stuff
+-- | -- | --
+12/22/2026 | VHS | Santa's Secret Trooper (VR Troopers) (12/23/2025)
+12/22/2026 | VHS | Trailers: Gumby the movie, Magic School Bus, Kidsongs home video collection, Mary Kate & Ashley Detectives. Fay's 12 Dogs of Christmas (12/23/2025)
+12/22/2026 | VHS | Biker Mice From Mars - Chill Zone (12/20/2005)
+11/24/2026 | VCR | The Cat's Meow: the video - a furball of frisky feline fun
+11/19/2026 | VCR | Safety 4 Kids Entertainment Presents The ABCs of Safety Part II
+11/17/2026 | VCR | Safety 4 Kids Entertainment Presents The ABCs of Safety Part I (2003?)
+11/05/2026 | VCR | Gospel of St Bernard: Macaroni Pizza
+11/05/2026 | VCR | Quigley's Village: Be Kind to One Another
+11/03/2026 | VCR | ("something sports related?") The FUN of Paintball
+11/03/2026 | VCR | ("A dinosaur tape... an interesting one") ViTSie Dinosaurs
+10/10/2026 | VCR | FEAR: ... The Terrifying Side of Athletic Competition 
+09/19/2026 | VCR | BERL (lol)
+09/19/2026 | VCR | ROAD WARRIORS SPECIAL (08/23/2022)
+09/19/2026 | VCR | 89 EXCITING wres (feat Legion of Doom / Road Warriors)
+09/19/2026 | VCR | MR HARVEY'S SEATTLE (fun) (09/06/2022)
+09/19/2026 | VCR | PHILIPS CD RECORDER (09/13/2022)
+09/19/2026 | VCR | SHADOWRUN (08/30/2022)
+09/19/2026 | VCR | MOMENTUM (08/23/2022)
+09/19/2026 | VCR | SYNTHAXE (incl Dolphin Dreams) (08/30/2022)
+09/19/2026 | VCR | 1992 wres JASON VS EVERYONE, ICEMAN (interspersed between following)
+09/19/2026 | VCR | JAPANESE TOY COMMERCIALS (interspersed between following) (09/13/2022)
+09/19/2026 | VCR | JVC HOW TO MAKE A VIDEO LETTER (08/30/2022)
+08/22/2026 | VCR | YES I CAN Asthma (8/23/2022)
+08/22/2026 | VCR | MegaKidsTV VIDEO, SEGA, GEO (09/20/2022) 
+08/22/2026 | VCR | SEGATA SANSHIROs (09/27/2022)
+08/13/2026 | VCR | How to Become a Teenage Ninja
+08/13/2026 | VCR | Sharp's Videoworld: Understanding Home Video
+08/08/2026 | VCR | (various Kavo intro sources ending with Lookie)
+08/08/2026 | VCR | SONY Handicam instructional
+08/08/2026 | VCR | Toshiba Mary
+08/08/2026 | VCR | National Exciting Video
+08/08/2026 | --- | SAUCED AND FOUND - 𝙁𝙑𝘾𝙍 𝙎𝙊𝙐𝙍𝘾𝙀 𝙈𝘼𝙏𝙀𝙍𝙄𝘼𝙇 
+07/25/2026 | VCR | ROCK'S WINNING WORKOUT WITHOUT WEIGHTS
+07/25/2026 | VCR | 𝙒𝙒𝙁 𝙏𝙃𝙀 𝘼𝙍𝘾𝘼𝘿𝙀 𝙂𝘼𝙈𝙀 (Bret Hart, code jockey, "Wrestlemania the Arcade Game")
+07/18/2026 | VCR | 𝙏𝙀𝙀𝙉𝙑𝙄𝘿 𝙑𝙄𝘿𝙀𝙊 𝙈𝘼𝙂𝘼𝙕𝙄𝙉𝙀 𝙑𝙊𝙇 1
+07/11/2026 | PS3 | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝘿𝙑𝘿 - 𝙏𝙃𝙀 𝙐𝙇𝙏𝙄𝙈𝘼𝙏𝙀 𝘿𝙑𝘿 𝙀𝙓𝙋𝙀𝙍𝙄𝙀𝙉𝘾𝙀
+07/09/2026 | PS3 | JammXkids Can't Dance Don't Want To feat Randy Jackson
+07/03/2026 | VCR | AV Mix: Dino, Majestic Peace
+07/02/2026 | VCR | KITEBOARDING: HOW TO RIP
+06/23/2026 | VCR | Richard Simmon's No Ifs Ands or Butts (feat Mr. Anatomy)
+06/20/2026 | PS2 | (DVD) Killer Instincts: Piranha: Wolf in the Water
+06/18/2026 | PS2 | (DVD) Road Rage 3 Need for Speed
+06/08/2026 | VCR | Macron-1 ("Darkstar's Revenge" feat Noel) 
+06/08/2026 | VCR | Learning Treehouse: Phonics Vol 1
+06/08/2026 | PS2 | (DVD) Neon Tuners and Custom Imports
+06/08/2026 | PS2 | (DVD) Using Your Garmin eTrex
+06/06/2026 | PS2 | (DVD) American DJ: Product DVD Volume 13
+06/04/2026 | VCR | Turning Points: Choosing to Create the Future of Your Dreams
+05/23/2026 | VCR | Quest for Excellence 7
+05/12/2026 | VCR | RHYTHM OF THE REEF (1998)
+04/18/2026 | VCR | [Trailers from MEAN GUNS] SLAM, CHINESE BOX, REDLINE, ARMSTRONG, CHAIRMAN OF THE BOARD
+04/18/2026 | VCR | Touring the Gateway Arch
+04/11/2026 | VCR | Health & Beyond aka Cellercize by David Hall
+04/11/2026 | VCR | Trailer reel from Getting In (1994), including "Natl Lampoon's Blind Date" (game), Ultimate Fighting Championship - the American Dream, Thunder in Paradise II, Witness to the Execution 
+04/04/2026 | VCR | 𝙑𝙄𝘿𝙀𝙊 𝙃𝙔𝙋𝙉𝙊𝙎𝙄𝙎: 𝙄𝙉𝘾𝙍𝙀𝘿𝙄𝘽𝙇𝙀 𝘾𝙊𝙉𝘾𝙀𝙉𝙏𝙍𝘼𝙏𝙄𝙊𝙉
+03/31/2026 | VCR | School Tape Program: U of Miami Orientation: Caring about You
+03/24/2026 | VCR | Emergency Preparedness: Keepin It Real with Ready in 3
+03/24/2026 | VCR | Now You're Talking - Parents and Kids Talk Straight about Drugs and Alcohol
+03/17/2026 | VCR | 𝙆𝙐𝙍𝙏 𝙒𝘼𝙍𝙉𝙀𝙍'𝙎 𝙂𝙊𝙊𝘿 𝙎𝙋𝙊𝙍𝙏𝙎 𝙂𝘼𝙉𝙂 (2003)
+03/14/2026 | VCR | SECRETS OF CAGE FIGHTING
+03/14/2026 | VCR | YAKOV'S JOKES FROM THE FOLKS (briefly)
+03/07/2026 | VCR | ZAP THE MAGICAL COMPUTER
+03/07/2026 | VCR | DRESS RIGHT FOR YOUR SHAPE
+03/05/2026 | VCR | DOGGIE ADVENTURE
+03/05/2026 | VCR | DOG SITTER VIDEO
+03/05/2026 | VCR | JUGGLEBUG
+02/17/2026 | VCR | Janna Larkin presents: Scarves: Tie into a Great Look
+02/14/2026 | VCR | Miss Manners on Weddings
+02/14/2026 | VCR | (Angela Lansbury's) Positive Moves
+02/07/2026 | PS3 | (DVD) My Fantastic Field Trip to the Planets
+01/29/2026 | PS3 | (DVD) Sargeant Safety: Basic Training
+01/29/2026 | VCR | CAT TV I (also boring, shows a snippet) 
+01/29/2026 | PS3 | (DVD) CAT TV II (mostly boring, fast forwards through most of it)
+01/20/2026 | PS3 | BRUM! episode "rampant robot"
+01/20/2026 | PS3 | 1992 Corn: from Farm to Table
+01/20/2026 | PS3 | (DVD) Kino Lens Cleaner (six test videos)
+01/10/2026 | PS3 | (DVD) 1998 "Brum Soccer Hero and other stories", episode "...and the Kidnapped Garden Gnome"
+01/10/2026 | VHS | 1990 Presenting with Polaroid
+01/10/2026 | VHS | 1989 Ed Emberly's Squiggles Dots and Lines
+01/10/2026 | VHS | 2000 YOUNG LIFE CHURCH CAMP SCRAPBOOK
+12/31/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝙈𝙄𝙇𝙇𝙀𝙉𝙉𝙄𝙐𝙈 2000
+12/27/2025 | PS3 | DVD "X-NILO SHOW: Dinosuars and the Bible"
+12/23/2025 | VHS | Fay's 12 Dogs of Christmas (incl trailers for other kid videos)
+12/20/2025 | VHS | Warren Miller - Snowriders 2
+12/16/2025 | VHS | Secret Adventures: SNAG
+12/13/2025 | PS3 | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝘿𝙑𝘿 - 𝙋𝙊𝙒𝙀𝙇𝙇 𝙋𝙍𝙀𝙎𝙀𝙉𝙏𝙎 𝘽𝘼𝙎𝙄𝘾 𝙏𝙍𝘼𝙄𝙉𝙄𝙉𝙂 +
+12/11/2025 | PS3 | DVD "Visual Musical Fun-Time DVD Library Volume 3 It's a Wonderful World to Discover"
+12/06/2025 | VHS | DINOSAUR! "Go back in time with DINOSUAR!" (Christoper Reeve)
+12/06/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝘾𝘼𝙍 𝘾𝙍𝘼𝙕𝙔: 𝙏𝙃𝙀 𝙃𝙄𝙂𝙃𝙇𝙄𝙂𝙃𝙏𝙎 
+12/02/2025 | VHS | Wish for Wings that Work (Opus and Bill the Cat)
+
+
+
+Outros
+------
+
+Latest Date | Video / Audio
+-- | --
+12/29/2026 | Track and Field Tigamask / Native Son - Farewell My Love (FVCR remix)
+
+
+Notes
+------
+* Archives of these stats are available via Github's History or Blame buttons
