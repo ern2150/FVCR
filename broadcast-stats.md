@@ -2,7 +2,6 @@ Table of Contents
 -----
  - [Mixtapes by Last Seen](#sorted-by-last-date-most-recent-date-ascending)
  - [Mixtape Decades Stats](#decades-by-weeks-since-seen-descending)
- - [Mixtapes with Updates](#mixtapes-with-updates-by-last-changed)
  - [Intros](#intros)
  - [Bonus Clips](#bonus-clips)
  - [Outros](#outros)
@@ -12,7 +11,7 @@ Table of Contents
 
 Sorted by Last date (Most recent date), ascending 
 -----
-[archive](broadcast-2025.md)
+[archive](broadcast-2026.md)
 Mixtape # | Mixtape Title | Last Seen | First Seen | Duration 
 -- | -- | -- | -- | -- 
 MM4 | I'm Glad to See You're Prepared to Die | 06/16/2026 | 4/4/2021 | 50
@@ -46,13 +45,13 @@ MM2 | Why Are You Playing Heroes? | 11/10/2026 | 2/23/2021 | 64
 64 | Hold You Close and Feel Things | 11/10/2026 | 4/18/2021 | 58
 MM1 | Get Rich Regardless of the Means (End of 2019) | 11/12/2026 | 11/14/2019 | 66
 MM19 | Ghost Shadow Squad | 11/12/2026 | 02/06/2022 | 55
-27 | [Open the Strange Realm](https://github.com/ern2150/FVCR/wiki/Mixtape-27:-Open-the-Strange-Realm) | 11/14/2026 ~~4/25/2021~~ | 3/8/2020 | 72
+27 | [Open the Strange Realm](https://github.com/ern2150/FVCR/wiki/Mixtape-27:-Open-the-Strange-Realm) | 11/14/2026 | 3/8/2020 | 72
 66 | Do You Really Have the Confidence? | 11/14/2026 | 5/23/2021 | 56
 MM5 | Danger Straight Ahead | 11/17/2026 | 4/4/2021 | 57
 MM8 | The Sword of Catastrophe | 11/19/2026 | 6/15/2021 | 58
 SMS1_2 | 𝙎𝘼𝙏𝙐𝙍𝘿𝘼𝙔 𝙈𝙊𝙍𝙉𝙄𝙉𝙂 𝙎𝙄𝙈𝙐𝙇𝘼𝙏𝙊𝙍 1 + 2 | 11/21/2026 | 09/30/2023 | 117
 69 | SUMMERTIME | 11/24/2026 | 7/4/2021 | 65
-19 | Easy Movie Intro Vortex | 11/28/2026 ~~8/20/2020~~ | 1/14/2020 | 85
+19 | [Easy Movie Intro Vortex](https://github.com/ern2150/FVCR/wiki/Mixtape-19:-Easy-Movie-Intro-Vortex) | 11/28/2026 | 1/14/2020 | 85
 68 | Endless Chain of Duels and Killings | 11/28/2026 | 6/27/2021 | 54
 78 | All for Revenge | 12/01/2026 | 1/9/2022 | 50
 82 | Are You Looking for Death? | 12/01/2026 | 05/15/2022 | 50
@@ -75,7 +74,7 @@ MM11 | I Can Stand the Pain | 12/16/2026 | 7/27/2021 | 65
 
 "Decades" by Weeks Since Seen, descending
 -----
-[archive](broadcast-2025.md#decades-by-last-seen-descending)
+[archive](broadcast-2026.md#decades-by-last-seen-descending)
 Decade | Available Tapes | Weeks since seen
 -- | -- | --
 Other | 6 | 4 (Sat)
@@ -86,16 +85,10 @@ MM10s | 10 | 2 (Wed)
 _90s_ | 2 | 0 (Tue)
 80s | 10 | 0 (Tue)
 
-Mixtapes with Updates (by Last Changed) 
------
-[archive](broadcast-2025.md#mixtapes-with-updates-by-last-changed)
-Mixtape # | Title | Update | Last Changed
--- | -- | -- | --
-
 
 Intros
 ------
-[archive](broadcast-2025.md#intros)
+[archive](broadcast-2026.md#intros)
 Latest Date | Video / Audio | Debut++
 -- | -- | --
 12/29/2026 | 𝘾𝙊𝘿𝙀 𝙉𝘼𝙈𝙀:𝙈𝘼𝙂𝙄𝘾
@@ -215,9 +208,6 @@ Latest Date | Video / Audio | Debut++
 08/07/2026 | Tough Maskman / Lindberg - Rush Life | ~5/10/2020
 08/07/2026 | Space - Just Blue (live) / (same as video) | 8/2/2020
 02/19/2026 | --
-12/20/2025 | **_FORGOTTEN VCR CHRISTMAS SPECIAL PART ONE_**
-12/20/2025 | Reader's Digest Old Fashioned Christmas / Parkland - Factory Settings | 12/20/2025
-12/20/2025 | --
 
 ++ outside of a mixtape or bonus clip, as a stream opener
 
@@ -226,7 +216,7 @@ Bonus Clips
 -----------
 (also includes things shown on-camera like VHS Covers)
 
-[archive](broadcast-2025.md#bonus-clips)
+[archive](broadcast-2026.md#bonus-clips)
 Latest Date | Cam / Video / Audio | Stuff
 -- | -- | --
 12/22/2026 | VHS | Santa's Secret Trooper (VR Troopers) (12/23/2025)
@@ -309,17 +299,6 @@ Latest Date | Cam / Video / Audio | Stuff
 01/10/2026 | VHS | 1990 Presenting with Polaroid
 01/10/2026 | VHS | 1989 Ed Emberly's Squiggles Dots and Lines
 01/10/2026 | VHS | 2000 YOUNG LIFE CHURCH CAMP SCRAPBOOK
-12/31/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝙈𝙄𝙇𝙇𝙀𝙉𝙉𝙄𝙐𝙈 2000
-12/27/2025 | PS3 | DVD "X-NILO SHOW: Dinosuars and the Bible"
-12/23/2025 | VHS | Fay's 12 Dogs of Christmas (incl trailers for other kid videos)
-12/20/2025 | VHS | Warren Miller - Snowriders 2
-12/16/2025 | VHS | Secret Adventures: SNAG
-12/13/2025 | PS3 | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝘿𝙑𝘿 - 𝙋𝙊𝙒𝙀𝙇𝙇 𝙋𝙍𝙀𝙎𝙀𝙉𝙏𝙎 𝘽𝘼𝙎𝙄𝘾 𝙏𝙍𝘼𝙄𝙉𝙄𝙉𝙂 +
-12/11/2025 | PS3 | DVD "Visual Musical Fun-Time DVD Library Volume 3 It's a Wonderful World to Discover"
-12/06/2025 | VHS | DINOSAUR! "Go back in time with DINOSUAR!" (Christoper Reeve)
-12/06/2025 | VHS | 𝙇𝙊𝙎𝙏 𝘼𝙉𝘿 𝙁𝙊𝙐𝙉𝘿 𝙑𝙃𝙎 - 𝘾𝘼𝙍 𝘾𝙍𝘼𝙕𝙔: 𝙏𝙃𝙀 𝙃𝙄𝙂𝙃𝙇𝙄𝙂𝙃𝙏𝙎 
-12/02/2025 | VHS | Wish for Wings that Work (Opus and Bill the Cat)
-
 
 
 Outros
